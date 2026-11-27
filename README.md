@@ -162,6 +162,7 @@ Open [http://localhost:3000](http://localhost:3000) in your browser to explore t
 
 ## 9. License & Attribution
 
-- **License**: MIT License
+- **Team**: 200 OK
+- **Team Member**: Sadman Sakib(Team leader), Md Shahriar Nasim Shawon
 - **Competition**: BRAC University Computer Club (BUCC) — Aethermind 2026
-- **Team**: ShromikSathi AI Development Team
+

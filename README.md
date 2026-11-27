@@ -2,7 +2,7 @@
 
 > **"Know Your Wages. Verify Your Work. Secure Your Financial Future."**
 
-**ShromikSathi AI** is a worker-first financial identity, wage transparency, and financial inclusion platform designed for Bangladesh's Ready-Made Garment (RMG) workers.
+**ShromikSathi AI** is a worker-first financial identity, wage transparency, and financial inclusion platform designed for Bangladesh's Ready-Made Garment (RMG) workers. The prototype is live at : https://shromiksathi-ai.vercel.app
 
 Developed for **Aethermind 2026 — National Innovation Challenge**, organized by BRAC University Computer Club (BUCC).
 

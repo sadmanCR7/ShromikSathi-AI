@@ -1,26 +1,87 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #F7F9FA;
+  --foreground: #172B3A;
+  --card-bg: #FFFFFF;
+  --card-border: #E2E8F0;
+  --muted-bg: #F1F5F9;
+}
+
+.dark {
+  --background: #0B1622;
+  --foreground: #E6EDF3;
+  --card-bg: #142332;
+  --card-border: #1E3448;
+  --muted-bg: #0F1C28;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-card: var(--card-bg);
+  --color-card-border: var(--card-border);
+  --color-muted: var(--muted-bg);
+  --color-deep-navy: #142B3B;
+  --color-primary-teal: #0F766E;
+  --color-soft-mint: #E8F5F1;
+  --color-neutral-bg: var(--background);
+  --color-warning-amber: #D97706;
+  --color-error-red: #DC2626;
+  --color-primary-text: var(--foreground);
+  --color-secondary-text: #64748B;
+  --color-success-green: #059669;
+  --color-light-teal: #CCFBF1;
+  --color-border-light: var(--card-border);
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans Bengali', 'Hind Siliguri', sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+}
+
+.dark .bg-white {
+  background-color: #142332 !important;
+}
+
+.dark .bg-neutral-bg {
+  background-color: #0E1B26 !important;
+}
+
+.dark .text-deep-navy {
+  color: #F1F5F9 !important;
+}
+
+.dark .text-primary-text {
+  color: #E2E8F0 !important;
+}
+
+.dark .text-secondary-text {
+  color: #94A3B8 !important;
+}
+
+.dark .border-border-light {
+  border-color: #1E3448 !important;
+}
+
+.dark .bg-soft-mint {
+  background-color: rgba(15, 118, 110, 0.22) !important;
+  color: #2DD4BF !important;
+}
+
+.dark .bg-amber-50 {
+  background-color: rgba(217, 119, 6, 0.18) !important;
+}
+
+.dark .bg-emerald-50 {
+  background-color: rgba(5, 150, 105, 0.18) !important;
+}
+
+.dark .bg-blue-50 {
+  background-color: rgba(30, 58, 138, 0.25) !important;
 }

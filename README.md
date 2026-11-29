@@ -157,7 +157,7 @@ npm run start
 ```
 
 Open [http://localhost:3000](http://localhost:3000) in your browser to explore the platform.
-
+otherwise visit live at : https://shromiksathi-ai.vercel.app
 ---
 
 ## 9. License & Attribution
